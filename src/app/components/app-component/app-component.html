@@ -1,0 +1,11 @@
+<main class="app-container">
+    <h1>My Task Board</h1>
+
+    <app-todo-input (addTodo)="handleAddTodo($event)"></app-todo-input>
+
+    <app-todo-list
+        [todos]="todos()"
+        (deleteTodo)="handleDeleteTodo($event)"
+        (toggleTodo)="handleToggleTodo($event)"
+     />
+</main>

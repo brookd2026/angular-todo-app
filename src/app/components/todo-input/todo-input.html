@@ -1,0 +1,6 @@
+<div class="input-group">
+    <input #taskInput type="text"
+         placeholder="Add a new task..."
+         (keyup.enter)="submit(taskInput)">
+    <button (click)="submit(taskInput)">Add Task</button>
+</div>

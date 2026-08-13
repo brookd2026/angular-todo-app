@@ -1,0 +1,11 @@
+<div class="todo-list">
+    @for (item of todos(); track item.id) {
+        <app-todo-item
+            [todo]="item"
+            (delete)="deleteTodo.emit($event)"
+            (toggle)="toggleTodo.emit($event)"
+         />
+    } @empty {
+        <p class="empty-message">No tasks left! Enjoy your day.</p>
+    }
+</div>
